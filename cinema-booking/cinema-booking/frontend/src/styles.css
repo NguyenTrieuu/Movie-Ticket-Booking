@@ -1,0 +1,63 @@
+:root {
+  --bg: #f2f4f8; --surface: #fff; --ink: #14213d; --muted: #667085; --line: #dfe3ec;
+  --accent: #b3122f; --accent-dark: #8e0e25; --ok: #1a7f4b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Be Vietnam Pro', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; padding: 12px 24px; background: var(--ink); color: #fff; }
+.topbar .brand { font-weight: 700; font-size: 20px; margin-right: 8px; }
+.topbar nav { display: flex; gap: 16px; flex: 1; flex-wrap: wrap; }
+.topbar a { opacity: .75; }
+.topbar a.active, .topbar a:hover { opacity: 1; }
+.topbar .auth { display: flex; gap: 14px; align-items: center; font-size: 14px; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+h1 { font-size: 24px; margin: 0 0 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; }
+.row > label { flex: 1; min-width: 160px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--muted); }
+input, select, textarea { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); }
+input:focus, select:focus, textarea:focus, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.btn { font: inherit; padding: 8px 14px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+.btn:hover { background: var(--accent-dark); }
+.btn.ghost { background: transparent; color: inherit; border: 1px solid currentColor; }
+.btn.danger { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 14px; }
+th { background: #eaedf4; font-weight: 500; }
+td.actions { display: flex; gap: 8px; }
+.msg { padding: 10px 12px; border-radius: 6px; margin-bottom: 12px; font-size: 14px; }
+.msg.error { background: #fde8ec; color: var(--accent-dark); }
+.msg.success { background: #e3f4ea; color: var(--ok); }
+.empty { color: var(--muted); padding: 24px; text-align: center; }
+.narrow { max-width: 400px; margin: 0 auto; }
+.narrow form { display: flex; flex-direction: column; gap: 12px; }
+.badge { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: #eaedf4; }
+.badge.cancelled { background: #fde8ec; color: var(--accent-dark); }
+.badge.full { background: #fde8ec; color: var(--accent-dark); }
+.table-wrap { overflow-x: auto; }
+
+/* ---- Module 4: đặt vé ---- */
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.showtime { padding: 14px 16px; }
+.showtime-main { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+.showtime strong { font-size: 17px; }
+.seatbar { width: 220px; max-width: 100%; height: 6px; background: #e3e7f0; border-radius: 3px; margin: 8px 0 4px; overflow: hidden; }
+.seatbar span { display: block; height: 100%; background: var(--ink); }
+.seatbar span.hot { background: var(--accent); }
+.buy { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.stepper button { font: inherit; width: 34px; height: 36px; border: 0; background: #fff; cursor: pointer; font-size: 18px; }
+.stepper button:disabled { color: #b8bfcc; cursor: not-allowed; }
+.stepper output { min-width: 36px; text-align: center; font-weight: 700; }
+.total { font-weight: 700; min-width: 100px; text-align: right; }
+.confirm { display: flex; gap: 8px; }
+.tabs { display: flex; gap: 4px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+.tabs button { font: inherit; background: none; border: 0; padding: 8px 14px; cursor: pointer; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs button.active { color: var(--ink); border-bottom-color: var(--accent); font-weight: 700; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.stats .card b { font-size: 22px; }
+@media (prefers-reduced-motion: no-preference) { .seatbar span { transition: width .3s; } }

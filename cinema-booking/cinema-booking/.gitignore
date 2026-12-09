@@ -1,0 +1,33 @@
+# Bí mật & môi trường — TUYỆT ĐỐI không đẩy lên Git
+.env
+*.env.local
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Python / AI
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+ai-service/logs/
+ai-service/data/flowers/
+ai-service/data/coco128/
+ai-service/runs/
+*.pt
+*.pth
+*.onnx
+
+# Đóng gói
+*.zip
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
