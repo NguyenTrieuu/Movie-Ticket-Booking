@@ -1,0 +1,20 @@
+[
+  {"q": "Mỗi lần đặt được tối đa bao nhiêu vé?", "source": "dat_ve.md", "must_contain": "tối đa 10 vé"},
+  {"q": "Tổng tiền vé được tính như thế nào?", "source": "dat_ve.md", "must_contain": "nhân với số vé"},
+  {"q": "Mã vé có dạng gì?", "source": "dat_ve.md", "must_contain": "BK"},
+  {"q": "Đặt vé cho suất đã bắt đầu được không?", "source": "dat_ve.md", "must_contain": "đã bắt đầu"},
+  {"q": "Nếu rạp đổi giá thì vé đã đặt có đổi giá không?", "source": "dat_ve.md", "must_contain": "giữ giá cũ"},
+  {"q": "Hủy vé phải trước giờ chiếu bao lâu?", "source": "huy_ve.md", "must_contain": "60 phút"},
+  {"q": "Hủy vé xong chỗ có được trả lại không?", "source": "huy_ve.md", "must_contain": "trả lại"},
+  {"q": "Có hủy được vé đã hủy rồi không?", "source": "huy_ve.md", "must_contain": "lần thứ hai"},
+  {"q": "Tôi muốn đổi sang suất chiếu khác thì làm sao?", "source": "huy_ve.md", "must_contain": "đặt vé mới"},
+  {"q": "Sắp chiếu hay đã xem thì xem ở đâu?", "source": "huy_ve.md", "must_contain": "Vé của tôi"},
+  {"q": "Giờ kết thúc suất chiếu được tính ra sao?", "source": "suat_chieu.md", "must_contain": "thời lượng"},
+  {"q": "Hai suất cùng phòng có được trùng giờ không?", "source": "suat_chieu.md", "must_contain": "chồng lấn"},
+  {"q": "Ai được thêm hoặc sửa suất chiếu?", "source": "suat_chieu.md", "must_contain": "quản trị viên"},
+  {"q": "Số chỗ còn lại của suất được tính thế nào?", "source": "phong_chieu.md", "must_contain": "sức chứa"},
+  {"q": "Có xóa được phòng đang có suất chiếu không?", "source": "phong_chieu.md", "must_contain": "Không thể xóa"},
+  {"q": "Mật khẩu tối thiểu bao nhiêu ký tự?", "source": "tai_khoan.md", "must_contain": "6 ký tự"},
+  {"q": "Đăng nhập có hiệu lực trong bao lâu?", "source": "tai_khoan.md", "must_contain": "1 ngày"},
+  {"q": "Quản trị viên được làm những gì?", "source": "tai_khoan.md", "must_contain": "quản trị viên"}
+]
