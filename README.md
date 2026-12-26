@@ -1,21 +1,83 @@
-# Movie Ticket Booking
+# 🎬 Movie Ticket Booking - Nhóm 2
 
-Website bán vé xem phim. React + Node.js/Express + MySQL.
+Website đặt vé xem phim được xây dựng bằng React, Node.js, Express và MySQL.
 
-## Cách chạy
-1. Bật Apache và MySQL trong XAMPP.
-2. Vào localhost/phpmyadmin, Import file database/schema.sql.
-3. Backend: cd backend, npm install, node --watch server.js (cổng 3000).
-4. Frontend: cd frontend, npm install, npm run dev (cổng 5173).
+## 1. Công nghệ sử dụng
 
-## Quy ước chung
-- API bắt đầu bằng /api, ví dụ /api/movies.
-- Vai trò trong CSDL: admin (Quản lý), customer (Khách hàng).
-- Mã lỗi: 401 chưa đăng nhập, 403 sai quyền, 409 trùng dữ liệu (trùng ghế).
+- **Frontend:** React, Vite
+- **Backend:** Node.js, Express
+- **Database:** MySQL
+- **Môi trường:** XAMPP
 
-## Phân công
-1. Quản lý danh sách phim: [tên]
-2. Quản lý suất chiếu: [tên]
-3. Tra cứu phim, suất chiếu: [tên]
-4. Đăng ký, đăng nhập, phân quyền: [tên]
-5. Đặt vé, tra cứu vé: [tên]
+## 2. Chức năng chính
+
+### Khách vãng lai
+- Xem phim đang chiếu và sắp chiếu.
+- Tìm kiếm phim.
+- Xem thông tin phim và suất chiếu.
+- Đăng ký, đăng nhập.
+
+### Khách hàng
+- Chọn suất chiếu và ghế ngồi.
+- Đặt vé xem phim.
+- Xem lịch sử đặt vé.
+
+### Quản lý
+- Thêm, xóa phim.
+- Thêm, xóa suất chiếu.
+- Tra cứu vé đã đặt.
+- Theo dõi ghế đã đặt và còn trống.
+
+## 3. Hướng dẫn cài đặt
+
+### Yêu cầu
+- Node.js và npm
+- XAMPP
+
+### Bước 1. Khởi tạo cơ sở dữ liệu
+
+- Mở XAMPP và bật Apache, MySQL.
+- Truy cập `http://localhost/phpmyadmin`.
+- Import file `database/schema.sql`.
+- Kiểm tra cấu hình kết nối MySQL trong backend.
+
+### Bước 2. Chạy Backend
+
+```bash
+cd backend
+npm install
+node --watch server.js
+```
+
+Backend chạy tại `http://localhost:3000`.
+
+### Bước 3. Chạy Frontend
+
+Mở terminal mới:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Truy cập `http://localhost:5173` để sử dụng website.
+
+## 4. Phân công nhiệm vụ
+
+| Module | Nội dung | Thực hiện |
+|--------|----------|-----------|
+| Module 1 | Dựng khung dự án và quản lý phim |[Nguyễn Công Triệu](https://github.com/NguyenTrieuu)|
+| Module 2 | Quản lý suất chiếu |
+| Module 3 | Tra cứu phim và suất chiếu |[Vũ Đình Thắng](https://github.com/vuthang06)|
+| Module 4 | Đăng ký, đăng nhập và phân quyền |[Lê Đức Thương](https://github.com/leducthuong17022005)|
+| Module 5 | Đặt vé và tra cứu vé |
+
+
+## 5. Lưu ý
+
+
+- Chỉ Quản lý được quản lý phim và suất chiếu.
+- Chỉ Khách hàng đã đăng nhập được đặt vé.
+- Hệ thống phải kiểm tra để tránh đặt trùng ghế.
+- Không được xóa phim có suất chiếu hoặc suất chiếu đã có vé đặt.
