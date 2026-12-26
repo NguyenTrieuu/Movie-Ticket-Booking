@@ -73,7 +73,9 @@ Truy cập `http://localhost:5173` để sử dụng website.
 | Module 4 | Đăng ký, đăng nhập và phân quyền |[Lê Đức Thương](https://github.com/leducthuong17022005)|
 | Module 5 | Đặt vé và tra cứu vé |
 
+
 ## 5. Lưu ý
+
 
 - Chỉ Quản lý được quản lý phim và suất chiếu.
 - Chỉ Khách hàng đã đăng nhập được đặt vé.
