@@ -68,8 +68,6 @@ Truy cập `http://localhost:5173` để sử dụng website.
 Tài khoản đăng ký qua website luôn là Khách hàng. Để tạo tài khoản Quản lý, bật MySQL, hoàn thành Bước 1 rồi chạy:
 
 ```bash
-cd backend
-npm install
 node scripts/create-admin.js admin@cinema.com matkhau123
 ```
 
