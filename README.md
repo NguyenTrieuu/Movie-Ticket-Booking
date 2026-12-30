@@ -81,8 +81,8 @@ node scripts/create-admin.js admin@cinema.com matkhau123
 |--------|----------|-----------|
 | Module 1 | Dựng khung dự án và quản lý phim |[Nguyễn Công Triệu](https://github.com/NguyenTrieuu)|
 | Module 2 | Quản lý suất chiếu |Triệu(BE)/Thắng(FE)|
-| Module 3 | Tra cứu phim và suất chiếu |[Vũ Đình Thắng](https://github.com/vuthang06)|
-| Module 4 | Đăng ký, đăng nhập và phân quyền |[Lê Đức Thương](https://github.com/leducthuong17022005)|
+| Module 3 | Tra cứu phim và suất chiếu |[Lê Đức Thương](https://github.com/leducthuong17022005)|
+| Module 4 | Đăng ký, đăng nhập và phân quyền |[Vũ Đình Thắng](https://github.com/vuthang06)|
 | Module 5 | Đặt vé và tra cứu vé |Thương(BE)/Triệu(FE)|
 
 
