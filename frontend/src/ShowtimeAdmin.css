@@ -1,0 +1,7 @@
+.showtime-admin form { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.showtime-admin input, .showtime-admin select, .showtime-admin button { padding: 8px; font: inherit; }
+.showtime-admin button { cursor: pointer; }
+.showtime-admin .notice { font-weight: bold; }
+.showtime-admin .table-wrap { overflow-x: auto; }
+.showtime-admin table { width: 100%; border-collapse: collapse; }
+.showtime-admin th, .showtime-admin td { border: 1px solid #888; padding: 8px; text-align: left; }
