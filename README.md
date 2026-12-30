@@ -63,6 +63,20 @@ npm run dev
 
 Truy cập `http://localhost:5173` để sử dụng website.
 
+### Bước 4. Tạo tài khoản Quản lý
+
+Tài khoản đăng ký qua website luôn là Khách hàng. Để tạo tài khoản Quản lý, bật MySQL, hoàn thành Bước 1 rồi chạy:
+
+```bash
+cd backend
+npm install
+node scripts/create-admin.js admin@cinema.com matkhau123
+```
+
+- Thay `admin@cinema.com` và `matkhau123` bằng email và mật khẩu của bạn (mật khẩu từ 6 ký tự).
+- Nếu email đã tồn tại, tài khoản được nâng thành Quản lý và đặt lại mật khẩu.
+- Đăng nhập bằng `POST http://localhost:3000/api/auth/login`.
+
 ## 4. Phân công nhiệm vụ
 
 | Module | Nội dung | Thực hiện |
