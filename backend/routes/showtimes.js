@@ -138,4 +138,42 @@ router.get("/", (req, res) => {
   });
 });
 
+// ===== Module 5: Lấy sơ đồ ghế & danh sách ghế đã đặt theo suất chiếu =====
+// GET /api/showtimes/:id/seats
+router.get("/:id/seats", async (req, res) => {
+  const showtimeId = req.params.id;
+
+  try {
+    const [showtimeRows] = await db.promise().query(
+      `SELECT s.id, s.price, s.start_time, r.name AS room_name, r.seat_rows, r.seats_per_row
+       FROM showtimes s
+       JOIN rooms r ON s.room_id = r.id
+       WHERE s.id = ?`,
+      [showtimeId]
+    );
+
+    if (showtimeRows.length === 0) {
+      return res.status(404).json({ message: "Không tìm thấy suất chiếu" });
+    }
+
+    const [seatRows] = await db.promise().query(
+      "SELECT seat_code FROM booking_seats WHERE showtime_id = ?",
+      [showtimeId]
+    );
+
+    const showtime = showtimeRows[0];
+    res.json({
+      showtime_id: showtime.id,
+      room_name: showtime.room_name,
+      start_time: showtime.start_time,
+      price: showtime.price,
+      seat_rows: showtime.seat_rows,
+      seats_per_row: showtime.seats_per_row,
+      booked_seats: seatRows.map((row) => row.seat_code),
+    });
+  } catch (err) {
+    res.status(500).json({ message: "Lỗi: " + err.message });
+  }
+});
+
 module.exports = router;
